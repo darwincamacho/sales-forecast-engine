@@ -1,0 +1,117 @@
+========================================
+FORECAST ENGINE - BITEL
+========================================
+
+Fecha de actualización : 17/07/2026 11:19
+
+========================================
+1. MIGRA PRE A POS - PRODUCTO CORE
+========================================
+
+Meta contractual        : 900
+Meta operativa temporal : 600
+Ventas acumuladas       : 330
+Proyección restante     : 231
+FORECAST FIN DE MES     : 561
+Cumplimiento meta 900   : 62.33%
+Cumplimiento meta 600   : 93.50%
+Días operados           : 14
+Días restantes          : 10
+Promedio diario         : 23.57
+
+========================================
+2. PORTABILIDAD
+========================================
+
+Meta                    : 90
+Ventas acumuladas       : 7
+Proyección restante     : 10
+FORECAST FIN DE MES     : 17
+Cumplimiento            : 18.89%
+Días operados           : 7
+Días restantes          : 10
+Promedio diario         : 1.00
+
+========================================
+3. MIGRA POS A POS
+========================================
+
+No aporta a la meta principal.
+
+Ventas acumuladas       : 116
+Proyección restante     : 75
+FORECAST FIN DE MES     : 191
+Días operados           : 10
+Días restantes          : 10
+Promedio diario         : 11.60
+
+========================================
+4. CONSOLIDADO GLOBAL
+========================================
+
+Ventas acumuladas       : 453
+Proyección restante     : 280
+FORECAST FIN DE MES     : 733
+Días operados           : 14
+Días restantes          : 10
+Promedio diario         : 32.36
+
+========================================
+PANORAMA MIGRA PRE A POS
+========================================
+
+FECHA | TIPO | VENTAS
+01/07/2026 | REAL | 9
+02/07/2026 | REAL | 21
+03/07/2026 | REAL | 42
+04/07/2026 | REAL | 20
+06/07/2026 | REAL | 34
+07/07/2026 | REAL | 36
+08/07/2026 | REAL | 33
+09/07/2026 | REAL | 17
+10/07/2026 | REAL | 22
+11/07/2026 | REAL | 14
+13/07/2026 | REAL | 16
+14/07/2026 | REAL | 29
+15/07/2026 | REAL | 20
+16/07/2026 | REAL | 17
+17/07/2026 | PROYECTADO | 30
+18/07/2026 | PROYECTADO | 10
+20/07/2026 | PROYECTADO | 25
+21/07/2026 | PROYECTADO | 30
+22/07/2026 | PROYECTADO | 21
+24/07/2026 | PROYECTADO | 30
+25/07/2026 | PROYECTADO | 10
+27/07/2026 | PROYECTADO | 25
+30/07/2026 | PROYECTADO | 20
+31/07/2026 | PROYECTADO | 30
+
+========================================
+PANORAMA GLOBAL
+========================================
+
+FECHA | TIPO | VENTAS
+01/07/2026 | REAL | 45
+02/07/2026 | REAL | 24
+03/07/2026 | REAL | 43
+04/07/2026 | REAL | 22
+06/07/2026 | REAL | 34
+07/07/2026 | REAL | 45
+08/07/2026 | REAL | 35
+09/07/2026 | REAL | 20
+10/07/2026 | REAL | 23
+11/07/2026 | REAL | 14
+13/07/2026 | REAL | 19
+14/07/2026 | REAL | 40
+15/07/2026 | REAL | 36
+16/07/2026 | REAL | 53
+17/07/2026 | PROYECTADO | 32
+18/07/2026 | PROYECTADO | 12
+20/07/2026 | PROYECTADO | 26
+21/07/2026 | PROYECTADO | 40
+22/07/2026 | PROYECTADO | 36
+24/07/2026 | PROYECTADO | 32
+25/07/2026 | PROYECTADO | 12
+27/07/2026 | PROYECTADO | 26
+30/07/2026 | PROYECTADO | 32
+31/07/2026 | PROYECTADO | 32
