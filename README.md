@@ -7,7 +7,7 @@
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-Data%20Source-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 [![Forecasting](https://img.shields.io/badge/Forecasting-Business%20Rules-2563EB)](#-forecast-methodology)
 
-## 📌 Introduction
+##  Introduction
 
 Bitel Sales Forecast Engine is a Python application designed to estimate
 month-end sales for a telecommunications sales operation.
@@ -30,7 +30,7 @@ The forecast is produced by a deterministic business algorithm based on
 historical averages, current-month performance, operational weights, and
 calendar constraints.
 
-## 🧩 Project Workflow
+##  Project Workflow
 
 ```mermaid
 flowchart TD
@@ -46,7 +46,7 @@ flowchart TD
     D --> E
 ```
 
-## 🎯 Business Problem
+##  Business Problem
 
 Operational managers need forward-looking answers:
 
@@ -65,7 +65,7 @@ position before the month ends.
 This engine closes that gap by combining closed-day actual sales with a
 date-by-date projection of the remaining operational calendar.
 
-## 💡 Solution
+##  Solution
 
 The engine provides an end-to-end forecasting and reporting workflow.
 
@@ -87,7 +87,7 @@ It:
 Every projected value can be traced to a weekday average and an operational
 date, making the process transparent and auditable.
 
-## ✨ Main Features
+##  Main Features
 
 - **SQL Server integration** through pyodbc.
 - **Weighted forecasting algorithm** using historical and current-month data.
@@ -108,7 +108,7 @@ date, making the process transparent and auditable.
 - **No Machine Learning training pipeline**.
 - **Deterministic and testable business rules**.
 
-## 🧭 Product Scope
+##  Product Scope
 
 | Product | Business role | Target |
 |---|---|---:|
@@ -201,7 +201,7 @@ Month-End Forecast =
 
 This identity is preserved for the consolidated result and each product.
 
-## 🗓️ Business Calendar Rules
+##  Business Calendar Rules
 
 - Actual sales include only dates earlier than today.
 - Today is never included as incomplete actual production.
@@ -213,7 +213,7 @@ This identity is preserved for the consolidated result and each product.
 
 The holiday list should be reviewed whenever the operational calendar changes.
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -226,7 +226,7 @@ The holiday list should be reviewed whenever the operational calendar changes.
 | python-dotenv | Environment configuration |
 | pyodbc | Database access |
 
-## 🏗️ Architecture
+##  Architecture
 
 ~~~text
 SQL Server
@@ -249,7 +249,7 @@ TXT / PNG / PDF outputs
 
 Database access, forecast rules, and presentation logic remain independent.
 
-## 📁 Project Structure
+##  Project Structure
 
 ~~~text
 bitel_sales_forecast/
@@ -289,7 +289,7 @@ bitel_sales_forecast/
 | src/check_sales_history.py | Historical-data checks |
 | src/extract_data.py | Supporting extraction workflow |
 
-## 📊 Outputs
+##  Outputs
 
 All reports are written to the outputs directory.
 
@@ -319,7 +319,7 @@ The implementation writes the timestamped equivalent:
 bitel_forecast_YYYYMMDD_HHMM.txt
 ~~~
 
-## ⚙️ Configuration
+##  Configuration
 
 Copy .env.example to .env and configure SQL Server:
 
@@ -339,7 +339,7 @@ access, and ODBC Driver 18 for SQL Server.
 
 Secrets must remain in .env and must not be committed.
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Clone the repository
 
@@ -383,7 +383,7 @@ python main.py
 The application extracts sales, calculates consolidated and product forecasts,
 generates both charts, creates the PDF, writes the TXT report, and prints paths.
 
-## 🛣️ Future Improvements
+##  Future Improvements
 
 - Confidence intervals.
 - Multiple forecasting models.
@@ -392,14 +392,14 @@ generates both charts, creates the PDF, writes the TXT report, and prints paths.
 - Telegram notifications.
 - Forecast accuracy monitoring.
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 The engine forecasts expected sales; it does not explain the causes behind
 performance. Performance analysis should be performed after forecasting with
 operational KPIs such as conversion, contactability, attendance, productivity,
 database quality, and rejection rates.
 
-## 👤 Author
+##  Author
 
 **Repository owner:** _Add name_
 
