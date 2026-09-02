@@ -30,6 +30,22 @@ The forecast is produced by a deterministic business algorithm based on
 historical averages, current-month performance, operational weights, and
 calendar constraints.
 
+## 🧩 Project Workflow
+
+```mermaid
+flowchart TD
+    A["Business Challenge<br/><br/>How many sales will we close?"]
+    B["SQL Server Database<br/><br/>Historical sales data"]
+    C["Python Forecast Engine<br/><br/>Historical Analysis<br/>Weekday Productivity<br/>Business Calendar<br/>Operational Rules"]
+    D["Executive Forecast<br/><br/>Forecast<br/>Charts<br/>PDF Report<br/>TXT Summary"]
+    E["Business Decisions<br/><br/>Operational Planning<br/>Target Tracking<br/>Resource Allocation"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+```
+
 ## 🎯 Business Problem
 
 Operational managers need forward-looking answers:
